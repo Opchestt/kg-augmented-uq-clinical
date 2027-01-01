@@ -298,13 +298,13 @@ Both `full` and `sliced` modes apply section removal to prevent information leak
 
 ## Citation
 
-If you find this work useful, please cite our paper:
+If you find this work useful, please cite our manuscript:
 
 ```bibtex
-@inproceedings{anonymous2026kg_uq,
+@unpublished{anonymous2026kg_uq,
   title     = {Knowledge Graph-Augmented Uncertainty Quantification for LLM-Based Clinical Diagnosis},
   author    = {Anonymous Authors},
-  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL)},
+  note      = {Unpublished manuscript}
   year      = {2026}
 }
 ```
