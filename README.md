@@ -90,10 +90,10 @@ Clinical Note
 
 | File | Purpose | Key Models Used |
 |------|---------|-----------------|
-| [`step1_extract_entities.py`](file:///home/hmilab/yuchieh/step1_extract_entities.py) |  Extracts clinically relevant entities from clinical narratives for KG-based evidence construction. | Qwen2.5-72B-Instruct |
-| [`standard_sampling.py`](file:///home/hmilab/yuchieh/standard_sampling.py) | Generates 100 stochastic responses per note and constructs the reference confidence distribution by semantically clustering generated disease entities. | Llama-3.1-8B / Qwen-7B / Mistral-7B / Gemma-3-4B, PubMedBERT-MNLI-MedNLI |
-| [`step2_combined_uq.py`](file:///home/hmilab/yuchieh/step2_combined_uq.py) | Core KG-Augmented UQ pipeline: computes LLM confidence, maps clinical entities to PrimeKG, performs coherence- and specificity-aware RWR, expands the candidate set, verifies expanded candidates, and fuses LLM and KG confidence. | Llama-3.1-8B / Qwen-7B / Mistral-7B / Gemma-3-4B, SapBERT, PubMedBERT-MNLI-MedNLI, PrimeKG |
-| [`uq_analysis.py`](file:///home/hmilab/yuchieh/uq_analysis.py) | Evaluates UQ methods against the sampling-based reference using ranking and retrieval metrics. | Qwen2.5-72B-Instruct |
+| [`step1_extract_entities.py`](./step1_extract_entities.py) |  Extracts clinically relevant entities from clinical narratives for KG-based evidence construction. | Qwen2.5-72B-Instruct |
+| [`standard_sampling.py`](./standard_sampling.py) | Generates 100 stochastic responses per note and constructs the reference confidence distribution by semantically clustering generated disease entities. | Llama-3.1-8B / Qwen-7B / Mistral-7B / Gemma-3-4B, PubMedBERT-MNLI-MedNLI |
+| [`step2_combined_uq.py`](./step2_combined_uq.py) | Core KG-Augmented UQ pipeline: computes LLM confidence, maps clinical entities to PrimeKG, performs coherence- and specificity-aware RWR, expands the candidate set, verifies expanded candidates, and fuses LLM and KG confidence. | Llama-3.1-8B / Qwen-7B / Mistral-7B / Gemma-3-4B, SapBERT, PubMedBERT-MNLI-MedNLI, PrimeKG |
+| [`uq_analysis.py`](./uq_analysis.py) | Evaluates UQ methods against the sampling-based reference using ranking and retrieval metrics. | Qwen2.5-72B-Instruct |
 
 ---
 
@@ -304,9 +304,8 @@ If you find this work useful, please cite our paper:
 @inproceedings{anonymous2026kg_uq,
   title     = {Knowledge Graph-Augmented Uncertainty Quantification for LLM-Based Clinical Diagnosis},
   author    = {Anonymous Authors},
-  booktitle = {Proceedings of Machine Learning for Health},
+  booktitle = {Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL)},
   year      = {2026}
-
 }
 ```
 
