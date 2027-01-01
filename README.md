@@ -304,7 +304,7 @@ If you find this work useful, please cite our manuscript:
 @unpublished{anonymous2026kg_uq,
   title     = {Knowledge Graph-Augmented Uncertainty Quantification for LLM-Based Clinical Diagnosis},
   author    = {Anonymous Authors},
-  note      = {Unpublished manuscript}
+  note      = {Unpublished manuscript},
   year      = {2026}
 }
 ```
